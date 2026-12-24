@@ -51,9 +51,20 @@ The following screenshots document a real university Classroom test: Google sign
 - Completion screen with star rating, copied feedback, optional WhatsApp draft and optional Chrome Web Store rating.
 - No tracking, subscription, external application server, or payment requirement for local use.
 
+## Download the project
+
+**Clone it with Git:**
+
+```bash
+git clone https://github.com/Ali-Khoso/ClassCrate-Bulk-PDF-Downloader.git
+cd ClassCrate-Bulk-PDF-Downloader
+```
+
+**Or download it without Git:** click the green **Code** button at the top of this page, choose **Download ZIP**, extract it and open the `ClassCrate-Bulk-PDF-Downloader-main` folder.
+
 ## Quick start
 
-1. Download this repo as ZIP and extract it.
+1. Clone the repo, or download and extract the ZIP, as shown above.
 2. Visit `chrome://extensions/` and enable **Developer mode**.
 3. Select **Load unpacked** and choose the **extension/** folder (not the repository root).
 4. Copy ClassCrate's extension ID shown by Chrome.
